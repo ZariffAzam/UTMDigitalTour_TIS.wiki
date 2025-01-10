@@ -49,7 +49,8 @@ stairs
 Guide
 ![20241217_161820](https://github.com/user-attachments/assets/0ec1e492-3ab4-4d39-a117-7dc8aac1c350)
 
-
+sec 01
+![image](https://github.com/user-attachments/assets/04db2fbe-d19e-4e3a-8f96-495ecca1bf5e)
 
 
 
